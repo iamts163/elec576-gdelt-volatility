@@ -1,6 +1,6 @@
 # Do Political Events Predict Sector Volatility?
 
-ELEC/COMP 576 final project, Rice University.
+ELEC/COMP 576 final project, Fall 2026, Rice University.
 
 Testing whether structured political-event features from GDELT improve
 next-day volatility classification for the XLE, XLF and XLK sector ETFs,
